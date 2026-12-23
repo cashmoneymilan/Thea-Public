@@ -2,7 +2,7 @@
 
 A playable edition of [Thea](https://buildthea.com) with five shopping boards. See how much is left for summer, your apartment, a car, gifts or a wedding.
 
-Open Summer and tap the New Balance shoes. The first tap moves them to considering. The second commits CA$204 and reduces the US$2,400 fund to US$2,253.24 at the board's example rate. A third tap puts the money back.
+[Open Summer](https://thea-boards.vercel.app/#summer) and tap the New Balance shoes. The first tap moves them to considering. The second commits CA$204 and reduces the US$2,400 fund to US$2,253.24 at the board's example rate. A third tap puts the money back.
 
 Edit the fund name or starting balance by selecting it. Tap the currency code to switch currencies. Each board remembers its own choices in this browser when local storage is available. Unpriced items and reference photos are for inspiration.
 

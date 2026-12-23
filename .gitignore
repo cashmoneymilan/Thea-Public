@@ -10,3 +10,5 @@ next-env.d.ts
 .ai/
 build/
 _archive/
+.vercel
+.env*.local
