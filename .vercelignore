@@ -1,0 +1,7 @@
+.ai
+build
+_archive
+node_modules
+.env*
+.git
+.next

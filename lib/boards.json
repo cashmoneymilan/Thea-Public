@@ -1,0 +1,463 @@
+[
+  {
+    "id": "summer",
+    "name": "Summer ’26",
+    "bankName": "summer fund",
+    "amount": 2400,
+    "currency": "USD",
+    "items": [
+      {
+        "id": "summer-0",
+        "description": "Aaron jeans",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779068305639/img-1779068658068-url",
+        "price": "$290.00",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "summer-1",
+        "description": "Buck Mason white tee",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779068305639/img-1779069469087-url",
+        "price": "$62.00",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "summer-2",
+        "description": "New Balance Men's MR993GL",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779068305639/img-1779069585035-url",
+        "price": "$204.00",
+        "currency": "CAD",
+        "kind": "product"
+      },
+      {
+        "id": "summer-3",
+        "description": "Salomon XT-6 Black",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779068305639/img-1779069607198-url",
+        "price": "",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "summer-4",
+        "description": "Waffle baseball cap",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779068305639/img-1779069720259-url",
+        "price": "$139.00",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "summer-5",
+        "description": "Beech Bag in olive",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779068305639/img-1779069751416-url",
+        "price": "$283.00",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "summer-6",
+        "description": "Seiko HCC004J1",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779068305639/img-1779069797368-url",
+        "price": "",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "summer-7",
+        "description": "AKILA Mira sunglasses",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779068305639/img-1779070786895-url",
+        "price": "$160.00",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "summer-8",
+        "description": "Summer boat",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779068305639/img-1779858621388-0",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      },
+      {
+        "id": "summer-9",
+        "description": "Waves",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779068305639/img-1779858621388-1",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      }
+    ]
+  },
+  {
+    "id": "apartment",
+    "name": "The Apartment I'm Moving Into Doesn't Exist Yet",
+    "bankName": "rent fund",
+    "amount": 5200,
+    "currency": "USD",
+    "items": [
+      {
+        "id": "apartment-0",
+        "description": "Casa Dalí, Coco Capitán",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779072645568/img-1779072667538-url",
+        "price": "€49.00",
+        "currency": "EUR",
+        "kind": "product"
+      },
+      {
+        "id": "apartment-1",
+        "description": "Le Creuset Dutch oven",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779072645568/img-1779072961213-url",
+        "price": "$439.99",
+        "currency": "CAD",
+        "kind": "product"
+      },
+      {
+        "id": "apartment-2",
+        "description": "Quick Fire hydrangea",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779072645568/img-1779073066006-url",
+        "price": "$369.00",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "apartment-3",
+        "description": "Floyd bed",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779072645568/img-1779073189962-url",
+        "price": "$1,720.00",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "apartment-4",
+        "description": "Sakura indigo rug",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779072645568/img-1779073238605-url",
+        "price": "",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "apartment-5",
+        "description": "White paint swatches",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779072645568/img-1779140231417-0",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      },
+      {
+        "id": "apartment-6",
+        "description": "Vase by the window",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779072645568/img-1779140231417-1",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      },
+      {
+        "id": "apartment-7",
+        "description": "Slate bath",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779072645568/img-1779140231418-2",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      },
+      {
+        "id": "apartment-8",
+        "description": "Stools and oak cabinetry",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779072645568/img-1779140231418-3",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      },
+      {
+        "id": "apartment-9",
+        "description": "Steel pitcher",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779072645568/img-1779140231418-4",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      },
+      {
+        "id": "apartment-10",
+        "description": "Kitchen",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779072645568/img-1779858541363-0",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      }
+    ]
+  },
+  {
+    "id": "wheels",
+    "name": "Wheels",
+    "bankName": "car fund",
+    "amount": 7800,
+    "currency": "USD",
+    "items": [
+      {
+        "id": "wheels-0",
+        "description": "Ferrari 458 Italia",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779171435626/img-1779856002024-url",
+        "price": "$249,995.00",
+        "currency": "CAD",
+        "kind": "product"
+      },
+      {
+        "id": "wheels-1",
+        "description": "Mercedes-AMG GT",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779171435626/img-1779856271609-url",
+        "price": "$89,888.00",
+        "currency": "CAD",
+        "kind": "product"
+      },
+      {
+        "id": "wheels-2",
+        "description": "Mercedes-Benz G-Class 580e",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779171435626/img-1779856537548-url",
+        "price": "$241,160.00",
+        "currency": "CAD",
+        "kind": "product"
+      },
+      {
+        "id": "wheels-3",
+        "description": "Cadillac Escalade Sport",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779171435626/img-1779856554445-url",
+        "price": "$137,493.00",
+        "currency": "CAD",
+        "kind": "product"
+      },
+      {
+        "id": "wheels-4",
+        "description": "BMW X5 M Competition",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779171435626/img-1779856591026-url",
+        "price": "$195,843.00",
+        "currency": "CAD",
+        "kind": "product"
+      },
+      {
+        "id": "wheels-5",
+        "description": "G 500",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779171435626/img-1779858391807-0",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      },
+      {
+        "id": "wheels-6",
+        "description": "Plaid seats",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779171435626/img-1779858391808-1",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      },
+      {
+        "id": "wheels-7",
+        "description": "Toyota truck",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779171435626/img-1779858391808-2",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      }
+    ]
+  },
+  {
+    "id": "gifts",
+    "name": "Gifts I Owe",
+    "bankName": "gift budget",
+    "amount": 900,
+    "currency": "USD",
+    "items": [
+      {
+        "id": "gifts-0",
+        "description": "Apple: The First 50 Years",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779856616482/img-1779856705954-url",
+        "price": "$70.00",
+        "currency": "CAD",
+        "kind": "product"
+      },
+      {
+        "id": "gifts-1",
+        "description": "SANTAL 33 EAU DE PARFUM GIFT SET | Eau De Parfum & Perfuming Body | Le Labo Fragrances",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779856616482/img-1779856934781-url",
+        "price": "",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "gifts-2",
+        "description": "MLB Sundae Slugger Ceramic Ice Cream Bowl Set",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779856616482/img-1779857087018-url",
+        "price": "$48.00",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "gifts-3",
+        "description": "AirPods Pro 3",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779856616482/img-1779857181666-url",
+        "price": "$329.00",
+        "currency": "CAD",
+        "kind": "product"
+      },
+      {
+        "id": "gifts-4",
+        "description": "USMNT 2026 Stadium Home Men's Nike Dri-FIT Football Replica Shirt",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779856616482/img-1779857244995-url",
+        "price": "",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "gifts-5",
+        "description": "Resurrection Aromatique Hand Wash",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779856616482/img-1779857270686-url",
+        "price": "$54.00",
+        "currency": "CAD",
+        "kind": "product"
+      },
+      {
+        "id": "gifts-6",
+        "description": "SPB121J1 | Seiko Watch Corporation",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779856616482/img-1779857331605-url",
+        "price": "",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "gifts-7",
+        "description": "Clifton 9 FP Movement Eggnog Running Shoes",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779856616482/img-1779857442244-url",
+        "price": "£130.00",
+        "currency": "GBP",
+        "kind": "product"
+      },
+      {
+        "id": "gifts-8",
+        "description": "Off-White Terrycloth Towel Set, 3 pcs",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779856616482/img-1779857613824-url",
+        "price": "$215.00",
+        "currency": "CAD",
+        "kind": "product"
+      },
+      {
+        "id": "gifts-9",
+        "description": "Paris Living Rooms",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779856616482/img-1779857638768-url",
+        "price": "$75.00",
+        "currency": "CAD",
+        "kind": "product"
+      },
+      {
+        "id": "gifts-10",
+        "description": "Stagg EKG Electric Kettle",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779856616482/img-1779857733967-url",
+        "price": "$199.95",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "gifts-11",
+        "description": "gifts for her",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779856616482/img-1779858511235-0",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      }
+    ]
+  },
+  {
+    "id": "union",
+    "name": "Union",
+    "bankName": "wedding cash",
+    "amount": 12500,
+    "currency": "USD",
+    "items": [
+      {
+        "id": "union-0",
+        "description": "AZAZIE GENEVA - Wedding Dresses",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779858792286/img-1779859600639-url",
+        "price": "$569.00",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "union-1",
+        "description": "Anthropologie",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779858792286/img-1779859874284-url",
+        "price": "$3,630.00",
+        "currency": "CAD",
+        "kind": "product"
+      },
+      {
+        "id": "union-2",
+        "description": "SuitSupply",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779858792286/img-1779859930397-url",
+        "price": "$1,199.00",
+        "currency": "CAD",
+        "kind": "product"
+      },
+      {
+        "id": "union-3",
+        "description": "Men",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779858792286/img-1779859979345-url",
+        "price": "",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "union-4",
+        "description": "Wedding Guest Book",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779858792286/img-1779860025736-url",
+        "price": "",
+        "currency": "USD",
+        "kind": "product"
+      },
+      {
+        "id": "union-5",
+        "description": "wedding",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779858792286/img-1779860129530-0",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      },
+      {
+        "id": "union-6",
+        "description": "wedding dress",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779858792286/img-1779860129531-1",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      },
+      {
+        "id": "union-7",
+        "description": "wedding 2",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779858792286/img-1779860129531-2",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      },
+      {
+        "id": "union-8",
+        "description": "suit details",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779858792286/img-1779860129531-3",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      },
+      {
+        "id": "union-9",
+        "description": "flowers",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779858792286/img-1779860129531-4",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      },
+      {
+        "id": "union-10",
+        "description": "bride and groom",
+        "src": "https://uwmriztqxscbneaqcgky.supabase.co/storage/v1/object/public/artifacts/eb1dad4b-2381-462d-b74e-c74cdd38130b/space-1779858792286/img-1779860129531-5",
+        "price": "",
+        "currency": "USD",
+        "kind": "reference"
+      }
+    ]
+  }
+]

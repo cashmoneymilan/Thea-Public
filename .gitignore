@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.vercel/
+out/
+.env*
+*.log
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.ai/
+build/
+_archive/

@@ -1,0 +1,341 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-eb-garamond);
+}
+
+:root {
+  --thea-page-gutter: clamp(24px, 4vw, 64px);
+  --thea-panel-padding: clamp(18px, 2vw, 28px);
+  --thea-group-gap: 16px;
+  --thea-button-px: 1.25rem;
+  --thea-button-py: 0.625rem;
+  --thea-button-min-h: 2.5rem;
+  --thea-safe-left-base: max(var(--thea-page-gutter), env(safe-area-inset-left, 0px));
+  --thea-safe-right-base: max(var(--thea-page-gutter), env(safe-area-inset-right, 0px));
+  --thea-safe-top-base: max(24px, env(safe-area-inset-top, 0px));
+  --thea-safe-bottom-base: max(24px, env(safe-area-inset-bottom, 0px));
+  --thea-safe-left: calc(var(--thea-safe-left-base) + var(--thea-workspace-left-inset, 0px));
+  --thea-safe-right: calc(var(--thea-safe-right-base) + var(--thea-workspace-right-inset, 0px));
+  --thea-safe-top: calc(var(--thea-safe-top-base) + var(--thea-workspace-top-inset, 0px));
+  --thea-safe-bottom: calc(var(--thea-safe-bottom-base) + var(--thea-workspace-bottom-inset, 0px));
+  --thea-overlay: #f5f0eb;
+  --thea-overlay-foreground: #2a2520;
+}
+
+.canvas-black {
+  --thea-overlay: #211f1c;
+  --thea-overlay-foreground: #e8e0d4;
+}
+
+.canvas-white {
+  --thea-overlay: #f5f0eb;
+  --thea-overlay-foreground: #2a2520;
+}
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+}
+
+html, body {
+  height: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overscroll-behavior: none;
+}
+
+.thea-surface {
+  /* Page content must remain part of the canvas, never a rectangular panel. */
+  background: transparent !important;
+  color: inherit;
+}
+
+.thea-overlay-surface {
+  background: color-mix(in srgb, var(--thea-overlay) 96%, transparent);
+  color: var(--thea-overlay-foreground);
+}
+
+/* Canvas texture - realistic paint canvas weave */
+.canvas-texture {
+  position: relative;
+}
+
+.canvas-texture::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  /* Crosshatch weave pattern */
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 3px,
+      rgba(128, 128, 128, 0.04) 3px,
+      rgba(128, 128, 128, 0.04) 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 3px,
+      rgba(128, 128, 128, 0.04) 3px,
+      rgba(128, 128, 128, 0.04) 4px
+    );
+}
+
+.canvas-texture::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  /* Noise grain via SVG filter */
+  filter: url(#canvas-noise);
+  opacity: 0.3;
+  background: transparent;
+}
+
+/* White canvas */
+.canvas-white {
+  background-color: #f5f0eb;
+  color: #2a2520;
+}
+
+.canvas-white::before {
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(180, 170, 155, 0.08) 2px,
+      rgba(180, 170, 155, 0.08) 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 2px,
+      rgba(180, 170, 155, 0.08) 2px,
+      rgba(180, 170, 155, 0.08) 3px
+    ),
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 5px,
+      rgba(180, 170, 155, 0.03) 5px,
+      rgba(180, 170, 155, 0.03) 6px
+    );
+}
+
+/* Black canvas */
+.canvas-black {
+  background-color: #1a1816;
+  color: #e8e0d4;
+}
+
+.canvas-black::before {
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(80, 75, 65, 0.1) 2px,
+      rgba(80, 75, 65, 0.1) 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 2px,
+      rgba(80, 75, 65, 0.1) 2px,
+      rgba(80, 75, 65, 0.1) 3px
+    ),
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 5px,
+      rgba(80, 75, 65, 0.05) 5px,
+      rgba(80, 75, 65, 0.05) 6px
+    );
+}
+
+/* The workspace root remains viewport-sized so fixed controls can honor safe
+   areas. The textured surface and interactive content consume dock insets. */
+.workspace-canvas-root.canvas-black,
+.workspace-canvas-root.canvas-white {
+  background: transparent;
+}
+
+.workspace-canvas-surface,
+.workspace-canvas-content {
+  position: absolute;
+  top: var(--thea-workspace-top-inset, 0px);
+  right: var(--thea-workspace-right-inset, 0px);
+  bottom: var(--thea-workspace-bottom-inset, 0px);
+  left: var(--thea-workspace-left-inset, 0px);
+  transition-duration: var(--thea-workspace-transition-ms, 180ms);
+  transition-property: top, right, bottom, left;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.workspace-canvas-surface {
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.workspace-canvas-content {
+  overflow: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .workspace-canvas-surface,
+  .workspace-canvas-content {
+    transition-duration: 0ms;
+  }
+}
+
+/* Drop zone styling */
+.drop-active {
+  outline: 2px dashed rgba(200, 190, 175, 0.4);
+  outline-offset: -20px;
+}
+
+.thea-page {
+  padding-left: var(--thea-safe-left-base);
+  padding-right: var(--thea-safe-right-base);
+}
+
+.thea-workspace-page {
+  padding-left: var(--thea-safe-left-base);
+  padding-right: var(--thea-safe-right-base);
+}
+
+.thea-fixed-top-left {
+  top: var(--thea-safe-top);
+  left: var(--thea-safe-left);
+}
+
+.thea-fixed-top-right {
+  top: var(--thea-safe-top);
+  right: var(--thea-safe-right);
+}
+
+.thea-fixed-bottom-left {
+  bottom: var(--thea-safe-bottom);
+  left: var(--thea-safe-left);
+}
+
+.thea-fixed-bottom-right {
+  right: var(--thea-safe-right);
+  bottom: var(--thea-safe-bottom);
+}
+
+.thea-fixed-bottom-center {
+  bottom: var(--thea-safe-bottom);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.thea-button {
+  display: inline-flex;
+  min-height: var(--thea-button-min-h);
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: var(--thea-button-py) var(--thea-button-px);
+  border: 1px solid currentColor;
+  background: transparent;
+  font-family: var(--font-eb-garamond);
+  font-style: italic;
+  line-height: 1.1;
+  letter-spacing: 0;
+  cursor: pointer;
+}
+
+.thea-button-sm {
+  min-height: 2.25rem;
+  padding: 0.5rem 1rem;
+}
+
+.thea-button-compact {
+  display: inline-flex;
+  min-height: 2rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.85rem 0.38rem;
+  border: 1px solid currentColor;
+  background: transparent;
+  font-family: var(--font-eb-garamond);
+  font-style: italic;
+  line-height: 1.1;
+  letter-spacing: 0;
+  cursor: pointer;
+}
+
+.thea-nav-divider {
+  display: inline-block;
+  width: 1px;
+  height: 1.35em;
+  align-self: center;
+  background: currentColor;
+  opacity: 0.28;
+}
+
+.thea-button-text {
+  display: inline-flex;
+  min-height: 2.25rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45rem 0.25rem;
+  background: transparent;
+  border: 0;
+  font-family: var(--font-eb-garamond);
+  font-style: italic;
+  line-height: 1.1;
+  letter-spacing: 0;
+  cursor: pointer;
+}
+
+.thea-footer {
+  padding: 24px var(--thea-safe-right) calc(22px + env(safe-area-inset-bottom, 0px)) var(--thea-safe-left);
+}
+
+.thea-panel {
+  padding: var(--thea-panel-padding);
+}
+
+/* iOS Safari auto-zooms any input with font-size < 16px and never zooms back.
+   Force 16px on all form controls on small screens — visual size of display
+   text (text-[13px] etc.) stays unchanged. */
+@media (max-width: 768px) {
+  input,
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+}
+
+/* Safe-area utilities — honor iPhone notch at top and home indicator at bottom.
+   Only applies in contexts where env(safe-area-inset-*) is non-zero, i.e.
+   when layout.tsx specifies viewport-fit=cover. */
+@supports (padding: env(safe-area-inset-top)) {
+  .safe-top { padding-top: env(safe-area-inset-top); }
+  .safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+  .safe-all {
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  /* Pure spacing helpers for absolute-positioned elements */
+  .top-safe { top: calc(env(safe-area-inset-top) + 0.5rem); }
+  .bottom-safe { bottom: calc(env(safe-area-inset-bottom) + 0.5rem); }
+}
+@keyframes thea-turntable-in {
+  from { opacity: 0.35; transform: translateX(0.4rem) scale(0.995); }
+  to { opacity: 1; transform: translateX(0) scale(1); }
+}
